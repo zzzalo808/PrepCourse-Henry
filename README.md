@@ -1,2 +1,1 @@
-# PrepCourse-Henry
-Este es un repositorio de prueba del Modulo 2 del PrepCourse de Henry
+Este es un proyecyo de como crear un repositorio y clonarlo desde github a mi computadora.
